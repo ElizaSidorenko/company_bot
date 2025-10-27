@@ -1,0 +1,72 @@
+{"ts": "2025-10-26T09:02:22.505444", "event": "start", "payload": {"user_id": 740051917}}
+{"ts": "2025-10-26T09:03:14.903271", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 0}}
+{"ts": "2025-10-26T09:03:21.757481", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 1}}
+{"ts": "2025-10-26T09:03:36.939240", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 2}}
+{"ts": "2025-10-26T09:03:47.369730", "event": "open_item", "payload": {"user_id": 740051917, "section": "process", "index": 0}}
+{"ts": "2025-10-26T09:03:49.789303", "event": "open_item", "payload": {"user_id": 740051917, "section": "process", "index": 1}}
+{"ts": "2025-10-26T09:03:52.229551", "event": "open_item", "payload": {"user_id": 740051917, "section": "process", "index": 2}}
+{"ts": "2025-10-26T09:04:02.189403", "event": "open_item", "payload": {"user_id": 740051917, "section": "contacts", "index": 0}}
+{"ts": "2025-10-26T09:04:11.631801", "event": "open_item", "payload": {"user_id": 740051917, "section": "quality", "index": 0}}
+{"ts": "2025-10-26T09:04:19.529554", "event": "open_item", "payload": {"user_id": 740051917, "section": "quality", "index": 1}}
+{"ts": "2025-10-26T09:10:08.612276", "event": "start", "payload": {"user_id": 740051917}}
+{"ts": "2025-10-26T09:20:28.098119", "event": "start", "payload": {"user_id": 740051917}}
+{"ts": "2025-10-26T09:20:55.881549", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 0}}
+{"ts": "2025-10-26T09:21:06.379749", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 1}}
+{"ts": "2025-10-26T09:21:25.377667", "event": "open_item", "payload": {"user_id": 740051917, "section": "exit", "index": 0}}
+{"ts": "2025-10-26T09:26:43.253695", "event": "start", "payload": {"user_id": 740051917}}
+{"ts": "2025-10-26T09:27:53.396728", "event": "start", "payload": {"user_id": 740051917}}
+{"ts": "2025-10-26T09:27:59.297437", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 0}}
+{"ts": "2025-10-26T09:29:30.222118", "event": "start", "payload": {"user_id": 449874043}}
+{"ts": "2025-10-26T09:30:01.430785", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 0}}
+{"ts": "2025-10-26T09:31:31.881257", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 1}}
+{"ts": "2025-10-26T09:34:50.283609", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 5}}
+{"ts": "2025-10-26T09:35:06.599490", "event": "open_item", "payload": {"user_id": 740051917, "section": "pvz", "index": 0}}
+{"ts": "2025-10-26T09:35:16.809697", "event": "open_item", "payload": {"user_id": 740051917, "section": "pvz", "index": 1}}
+{"ts": "2025-10-26T09:49:21.352331", "event": "start", "payload": {"user_id": 385195220}}
+{"ts": "2025-10-26T09:49:25.868597", "event": "open_item", "payload": {"user_id": 385195220, "section": "pvz", "index": 0}}
+{"ts": "2025-10-26T09:49:31.380050", "event": "open_item", "payload": {"user_id": 385195220, "section": "pvz", "index": 1}}
+{"ts": "2025-10-26T09:49:39.278596", "event": "open_item", "payload": {"user_id": 385195220, "section": "pvz", "index": 2}}
+{"ts": "2025-10-26T09:49:44.940795", "event": "open_item", "payload": {"user_id": 385195220, "section": "pvz", "index": 3}}
+{"ts": "2025-10-26T09:50:09.468617", "event": "open_item", "payload": {"user_id": 385195220, "section": "culture", "index": 0}}
+{"ts": "2025-10-26T09:50:21.198857", "event": "open_item", "payload": {"user_id": 385195220, "section": "culture", "index": 1}}
+{"ts": "2025-10-26T09:50:26.191007", "event": "open_item", "payload": {"user_id": 385195220, "section": "money", "index": 0}}
+{"ts": "2025-10-26T09:50:39.270451", "event": "open_item", "payload": {"user_id": 385195220, "section": "money", "index": 1}}
+{"ts": "2025-10-26T09:50:45.339323", "event": "open_item", "payload": {"user_id": 385195220, "section": "money", "index": 2}}
+{"ts": "2025-10-26T09:50:57.630487", "event": "open_item", "payload": {"user_id": 385195220, "section": "exit", "index": 0}}
+{"ts": "2025-10-26T09:57:40.768484", "event": "start", "payload": {"user_id": 740051917}}
+{"ts": "2025-10-26T09:57:51.954353", "event": "open_item", "payload": {"user_id": 740051917, "section": "culture", "index": 0}}
+{"ts": "2025-10-26T09:57:57.104956", "event": "open_item", "payload": {"user_id": 740051917, "section": "culture", "index": 1}}
+{"ts": "2025-10-26T09:58:06.043170", "event": "open_item", "payload": {"user_id": 740051917, "section": "feedback", "index": 0}}
+{"ts": "2025-10-26T09:58:17.413435", "event": "open_item", "payload": {"user_id": 740051917, "section": "cdek", "index": 1}}
+{"ts": "2025-10-26T10:00:13.916909", "event": "open_item", "payload": {"user_id": 385195220, "section": "feedback", "index": 1}}
+{"ts": "2025-10-26T10:00:34.592570", "event": "open_item", "payload": {"user_id": 385195220, "section": "culture", "index": 0}}
+{"ts": "2025-10-26T10:00:44.442537", "event": "open_item", "payload": {"user_id": 385195220, "section": "pvz", "index": 3}}
+{"ts": "2025-10-26T10:15:53.761545", "event": "open_item", "payload": {"user_id": 385195220, "section": "pvz", "index": 2}}
+{"ts": "2025-10-27T09:46:16.466850", "event": "start", "payload": {"user_id": 740051917}}
+{"ts": "2025-10-27T09:46:16.602378", "event": "start", "payload": {"user_id": 449874043}}
+{"ts": "2025-10-27T09:46:16.603491", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 2}}
+{"ts": "2025-10-27T09:46:16.604626", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 1}}
+{"ts": "2025-10-27T09:46:16.605544", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 0}}
+{"ts": "2025-10-27T09:46:35.900512", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 0}}
+{"ts": "2025-10-27T09:46:39.119054", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 1}}
+{"ts": "2025-10-27T09:46:53.504593", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 2}}
+{"ts": "2025-10-27T09:46:57.117325", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 3}}
+{"ts": "2025-10-27T09:47:00.349554", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 4}}
+{"ts": "2025-10-27T09:47:05.667641", "event": "open_item", "payload": {"user_id": 449874043, "section": "welcome", "index": 5}}
+{"ts": "2025-10-27T09:47:55.932595", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 0}}
+{"ts": "2025-10-27T09:47:59.583318", "event": "open_item", "payload": {"user_id": 449874043, "section": "pvz", "index": 0}}
+{"ts": "2025-10-27T09:48:13.946047", "event": "open_item", "payload": {"user_id": 449874043, "section": "pvz", "index": 1}}
+{"ts": "2025-10-27T09:48:19.075068", "event": "open_item", "payload": {"user_id": 449874043, "section": "pvz", "index": 2}}
+{"ts": "2025-10-27T09:48:27.497064", "event": "open_item", "payload": {"user_id": 449874043, "section": "pvz", "index": 3}}
+{"ts": "2025-10-27T09:48:29.892783", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 1}}
+{"ts": "2025-10-27T09:48:32.505567", "event": "open_item", "payload": {"user_id": 740051917, "section": "welcome", "index": 2}}
+{"ts": "2025-10-27T09:48:39.730789", "event": "open_item", "payload": {"user_id": 449874043, "section": "cdek", "index": 0}}
+{"ts": "2025-10-27T09:48:49.265882", "event": "open_item", "payload": {"user_id": 449874043, "section": "docs", "index": 0}}
+{"ts": "2025-10-27T09:49:09.446377", "event": "open_item", "payload": {"user_id": 449874043, "section": "exit", "index": 0}}
+{"ts": "2025-10-27T09:49:17.718318", "event": "open_item", "payload": {"user_id": 449874043, "section": "vacation", "index": 0}}
+{"ts": "2025-10-27T09:49:22.958909", "event": "open_item", "payload": {"user_id": 449874043, "section": "vacation", "index": 1}}
+{"ts": "2025-10-27T09:49:24.928253", "event": "open_item", "payload": {"user_id": 449874043, "section": "vacation", "index": 2}}
+{"ts": "2025-10-27T09:49:29.717507", "event": "open_item", "payload": {"user_id": 449874043, "section": "culture", "index": 0}}
+{"ts": "2025-10-27T09:49:31.859620", "event": "open_item", "payload": {"user_id": 449874043, "section": "culture", "index": 1}}
+{"ts": "2025-10-27T09:49:36.087303", "event": "open_item", "payload": {"user_id": 449874043, "section": "feedback", "index": 0}}
+{"ts": "2025-10-27T09:49:38.549589", "event": "open_item", "payload": {"user_id": 449874043, "section": "feedback", "index": 1}}
